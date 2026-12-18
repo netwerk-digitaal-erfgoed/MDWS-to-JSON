@@ -1,4 +1,9 @@
 # van MAIS Flexis 'Uitvoer naar MDWS' naar JSON
+
+## ⚠️ This repository is archived.
+
+It is no longer maintained.
+
 Dit script (index.js) maakt van een 'Uitvoer naar MDWS'-tekstbestand een JSON bestand.
 
 ## Install
